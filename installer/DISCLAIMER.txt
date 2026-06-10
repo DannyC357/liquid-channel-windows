@@ -1,0 +1,42 @@
+PLEASE READ BEFORE INSTALLING
+=============================
+
+This is a hobby project.
+
+I am not a professional software developer and I do not represent any
+company. I am just a Liquid Channel owner who wanted to get my own unit
+working again on a modern 64-bit version of Windows, and I am sharing the
+result in case it helps other owners of the same hardware.
+
+NO WARRANTY
+-----------
+This software is provided "AS IS", without warranty of any kind, express
+or implied, including but not limited to the warranties of
+merchantability, fitness for a particular purpose, and non-infringement.
+
+USE AT YOUR OWN RISK
+--------------------
+By installing and using this software you agree that:
+
+  * You use it entirely at your own risk.
+  * I am NOT responsible or liable for any damage, loss, or harm of any
+    kind that may result, including (but not limited to) damage to your
+    Liquid Channel hardware, your computer, your operating system, your
+    audio setup, or any loss of data, presets, backups, or settings.
+  * The "Native Control (advanced)" tool can ERASE and OVERWRITE the
+    contents of your Liquid Channel's memory. Only use it if you
+    understand what it does, and always keep a known-good backup (.lqb)
+    of your unit somewhere safe first.
+  * You are responsible for making your own backups before making any
+    changes to your device.
+
+NOT AFFILIATED WITH FOCUSRITE
+-----------------------------
+This project is NOT affiliated with, endorsed by, or supported by
+Focusrite Audio Engineering Ltd. "Focusrite" and "Liquid Channel" are
+trademarks of their respective owner and are used here only to describe
+the hardware this software is for. The original driver and GUI bundled
+here are Focusrite's own work, included solely to make the hardware
+usable again.
+
+If you do not agree with all of the above, do not install this software.

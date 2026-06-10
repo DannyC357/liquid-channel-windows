@@ -1,0 +1,10 @@
+# Build output
+/build/
+
+# Original Focusrite files supplied by the user (NOT redistributed here).
+# Place the unmodified 2010 driver + GUI under extracted/ to build the
+# installer. See installer/LiquidChannel.iss and README.md.
+/extracted/
+
+# Inno Setup intermediate
+*.iss.bak

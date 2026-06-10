@@ -1,0 +1,42 @@
+Liquid Channel for Modern Windows
+=================================
+
+This is an unofficial community installer that bundles Focusrite's
+original 2010 driver and GUI for the Liquid Channel hardware with a
+small registry-shim launcher that makes the GUI work on current 64-bit
+Windows.
+
+What it installs:
+  * ffLiquid.sys - Focusrite's original signed USB kernel driver.
+  * LiquidControl.exe - Focusrite's original 32-bit GUI, unmodified.
+  * LiquidChannelLauncher.exe - new utility that plants the registry
+    values the GUI needs (Control\ReferenceCount and SymbolicLink) and
+    then starts the GUI.
+  * LiquidChannelDiag.exe - a diagnostic that checks the driver and the
+    device pipes.
+
+Please also read DISCLAIMER.txt: this is a hobby project, provided with
+no warranty, and the author is not responsible for any damage or data
+loss. You accept that disclaimer during installation.
+
+What this is not:
+  * It is not affiliated with, endorsed by, or supported by Focusrite
+    Audio Engineering Ltd.
+  * It is not a Focusrite product release. Focusrite stopped supporting
+    the Liquid Channel many years ago.
+  * Focusrite, the FF logo, LIQUID CHANNEL and related marks are
+    trademarks of Focusrite Audio Engineering Ltd. They appear in the
+    bundled binaries (which are Focusrite's own work) and are used here
+    solely to make the hardware usable again.
+
+Use it freely. If Focusrite ever asks the maintainers to take this
+distribution down, we will.
+
+After install:
+  1. Plug the Liquid Channel in.
+  2. Open the Start Menu shortcut "LiquidControl" (NOT LiquidControl.exe
+     directly).
+  3. The launcher will prompt for UAC the first time; it needs admin
+     rights to write the small registry shim.
+  4. In the GUI's "LiquidChannel" menu, pick the Device number that
+     matches the USB ID shown on the unit's front panel.
